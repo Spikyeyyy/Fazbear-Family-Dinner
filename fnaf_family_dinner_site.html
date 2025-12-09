@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Family Dinner - Cardápio Oficial</title>
+    <style>
+        body {
+            margin: 0;
+            background: #f8d34b;
+            font-family: Arial, sans-serif;
+            color: #3a1d00;
+        }
+
+        header {
+            background: #b30000;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        header img {
+            height: 150px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+            background: #fff7d6;
+            border: 5px solid #b30000;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .menu-section {
+            background: #ffe28a;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border: 3px solid #b30000;
+        }
+
+        .section-title {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .item {
+            background: #fff;
+            padding: 15px;
+            border-radius: 8px;
+            border: 2px solid #b30000;
+            font-size: 18px;
+        }
+
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 22px;
+            padding-bottom: 20px;
+            font-weight: bold;
+        }
+
+        /* Texto secreto */
+        .secret {
+            position: fixed;
+            bottom: 5px;
+            right: 10px;
+            font-size: 10px;
+            opacity: 0.15;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="fredbear_logo.png" alt="Family Dinner Logo" />
+    </header>
+
+    <div class="container">
+        <h1>Family Dinner - Cardápio Oficial</h1>
+
+        <!-- Value Deals -->
+        <div class="menu-section">
+            <div class="section-title">Promoções da Casa</div>
+            <div class="grid">
+                <div class="item">2 tokens + 1 Pizza Média → $3.99</div>
+                <div class="item">80 tokens + 3 Pizzas Grandes → $8.99</div>
+                <div class="item">40 tokens + 2 Pizzas Médias → $5.99</div>
+                <div class="item">120 tokens + 4 Pizzas Grandes → $10.99</div>
+            </div>
+        </div>
+
+        <!-- Pizzas -->
+        <div class="menu-section">
+            <div class="section-title">Pizzas</div>
+            <div class="grid">
+                <div class="item">Small - $2.99</div>
+                <div class="item">Medium - $4.99</div>
+                <div class="item">Large - $6.99</div>
+                <div class="item">Veggie Lovers</div>
+                <div class="item">All Meat Combo</div>
+                <div class="item">Chica Special</div>
+            </div>
+        </div>
+
+        <!-- Wings -->
+        <div class="menu-section">
+            <div class="section-title">Chica's Wings</div>
+            <div class="grid">
+                <div class="item">Small - $2.99</div>
+                <div class="item">Medium - $4.99</div>
+                <div class="item">XL Party - $9.99</div>
+            </div>
+        </div>
+
+        <!-- Extras -->
+        <div class="menu-section">
+            <div class="section-title">Bebidas & Entradas</div>
+            <div class="grid">
+                <div class="item">Soda - $0.75</div>
+                <div class="item">Water - $0.25</div>
+                <div class="item">Chicken Tenders - $1.99</div>
+                <div class="item">Foxy's Sub - $2.99</div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        Five Nights at Freddy's: Family Dinner... Dezembro
+    </footer>
+
+    <div class="secret">ULTIMATE BACKSTAGE!!!!!!</div>
+</body>
+</html>
